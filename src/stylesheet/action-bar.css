@@ -1,0 +1,49 @@
+.action-bar{
+    width: 100vw;
+    height: 35px;
+    margin: 0;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: black;
+    color: white;
+}
+
+.left-actions{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.left-actions .system-actions{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+}
+
+.left-actions .system-actions .item{
+    padding: 3px 10px;
+    border-radius: 20px;
+    max-height: 20px;
+}
+
+.left-actions .system-actions .item:hover{
+    cursor: default;
+}
+
+.left-actions .system-actions .item.active{
+    background-color: rgba(255, 255, 255, 0.36);
+}
+
+.left-actions .system-actions .profile-action-button .profile-photo{
+    width: 20px;
+    height: 20px;
+}
