@@ -1,6 +1,6 @@
 .action-bar{
     width: 100vw;
-    height: 35px;
+    height: 32px;
     margin: 0;
 
     position: fixed;
@@ -14,6 +14,9 @@
 
     background-color: black;
     color: white;
+
+    font-size: 14px;
+    user-select: none;
 }
 
 .left-actions{
@@ -22,6 +25,7 @@
     align-items: center;
 }
 
+/* System/process related actions */
 .left-actions .system-actions{
     display: flex;
     flex-direction: row;
@@ -30,9 +34,13 @@
 }
 
 .left-actions .system-actions .item{
-    padding: 3px 10px;
-    border-radius: 20px;
+    padding: 3px 14px;
+    border-radius: 10.5px;
     max-height: 20px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    margin: 0px -5px;
 }
 
 .left-actions .system-actions .item:hover{
@@ -46,4 +54,24 @@
 .left-actions .system-actions .profile-action-button .profile-photo{
     width: 20px;
     height: 20px;
+    border-radius: 50%;
+}
+
+/* Application-specific segment of action bar */
+.left-actions .application-actions .item{
+    padding: 3px 14px;
+    border-radius: 10.5px;
+    max-height: 20px;
+    font-weight: normal;
+    display: inline-flex;
+    align-items: center;
+    margin: 0px -5px;
+}
+
+.left-actions .application-actions .item:hover{
+    cursor: default;
+}
+
+.left-actions .application-actions .item:active{
+    background-color: rgba(255, 255, 255, 0.36);
 }

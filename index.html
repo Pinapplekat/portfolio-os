@@ -4,8 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elijah Ryerson</title>
-    <script src="src/index.js"></script>
+    <script src="src/funcs/begin.js" type="module"></script>
     <link rel="stylesheet" href="/src/stylesheet/main.css">
+    <link rel="stylesheet" href="/src/stylesheet/dock.css">
+    <link rel="stylesheet" href="/src/stylesheet/action-bar.css">
+    <link rel="stylesheet" href="/src/stylesheet/resources.css">
 </head>
 <body>
 
@@ -23,8 +26,14 @@
 
             <!-- Application-specific actions, like File, Edit, Selection, etc. -->
             <div class="application-actions">
-                <span class="specific-action">
-
+                <span class="item app-action">
+                    File
+                </span>
+                <span class="item app-action">
+                    Edit
+                </span>
+                <span class="item app-action">
+                    Example
                 </span>
             </div>
          </div>
@@ -40,10 +49,24 @@
     </div>
 
     <!-- Dock of apps at the bottom of the screen -->
-    <div class="application-dock">
+    <!-- <div class="application-dock glass-primary">
         <img src="" alt="" class="medium-application-launcher">
         <img src="" alt="" class="medium-application-launcher">
-    </div>
+    </div> -->
 
+    <!-- Templates -->
+
+    <!-- Context Menu -->
+    <template id="context-menu">
+        <div class="context-menu glass-primary">
+            <div class="context-menu-section">
+                <div class="item context-menu-item">Item</div>
+            </div>
+            <br class="context-menu-break">
+        </div>
+    </template>
+
+
+    
 </body>
 </html>

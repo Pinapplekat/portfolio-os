@@ -1,0 +1,5 @@
+.glass-primary{
+    backdrop-filter: blur(10px);
+    border-bottom: 0.5px solid rgba(226, 226, 226, 0.461);
+    border-top: 0.5px solid rgba(226, 226, 226, 0.461);
+}
