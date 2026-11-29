@@ -54,8 +54,7 @@ export function initSystenActionListeners(){
     for(let i = 0; i <= systemActionButtons.length-1; i++){
         console.log(systemActionButtons[i])
         systemActionButtons[i].onclick = () => {
-            const menu = new ContextMenu(null, {x: 0, y:0})
-            menu.beginMenu()
+            const menu = new ContextMenu(null, {x: systemActionButtons[i].getB, y:0})
         }
     }
 }

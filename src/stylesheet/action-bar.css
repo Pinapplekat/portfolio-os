@@ -19,8 +19,8 @@
     user-select: none;
 }
 
-.item{
-    height: 23px;
+.action-item{
+    height: 18px;
     margin: 0px -5px;
     padding: 0px 14px;
     border-radius: 10.5px;
