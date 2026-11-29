@@ -1,5 +1,41 @@
 .glass-primary{
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     border-bottom: 0.5px solid rgba(226, 226, 226, 0.461);
     border-top: 0.5px solid rgba(226, 226, 226, 0.461);
+}
+
+.context-menu{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: max-content;
+    min-width: 150px;
+
+    border-radius: 14px;
+    background-color: rgba(33, 33, 33, 0.772);
+}
+
+.context-menu .context-menu-section{
+    display: flex;
+    flex-direction: column;
+    width: inherit;
+    align-items: left;
+    justify-content: left;
+}
+
+.context-menu .context-menu-section .item, .context-menu-item{
+    width: inherit;
+    /* padding: 0px 3px; */
+    text-align: left;
+    color: white;
+    border-radius: 7px;
+}
+.context-menu .context-menu-section .item:hover, .context-menu-item:hover{
+    background-color: rgb(18, 93, 255);
 }

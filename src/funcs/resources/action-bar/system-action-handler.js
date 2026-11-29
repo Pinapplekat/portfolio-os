@@ -1,4 +1,8 @@
-function beginProcess(appID){}
+import { ContextMenu } from "../context-menu.js"
+
+function beginProcess(appID){
+    console.log("Would start process: "+appID)
+}
 
 export const systemActions = [
     {
@@ -38,13 +42,6 @@ export const systemActions = [
                     displayImageURL: null,
                     action: beginProcess("")
                 }
-            ],
-            [
-                {
-                    displayName: "System Settings",
-                    displayImageURL: null,
-                    action: beginProcess("system-settings")
-                }
             ]
         ]
         
@@ -53,8 +50,12 @@ export const systemActions = [
 
 export function initSystenActionListeners(){
     const systemActionButtons = document.querySelector('.system-actions').querySelectorAll('.item')
-
-    for(i == 0; i < systemActionButtons.length-1; i++){
-
+    console.log(systemActionButtons)
+    for(let i = 0; i <= systemActionButtons.length-1; i++){
+        console.log(systemActionButtons[i])
+        systemActionButtons[i].onclick = () => {
+            const menu = new ContextMenu(null, {x: 0, y:0})
+            menu.beginMenu()
+        }
     }
 }
