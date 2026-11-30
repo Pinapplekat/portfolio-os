@@ -18,10 +18,10 @@
         <!-- Far-left actions, like the profile picture and the application name -->
          <div class="left-actions">
             <div class="system-actions">
-                <div class="profile-action-button item action-item">
+                <div class="profile-action-button item action-item" data-id="system-profile">
                     <img src="/media/images/profile-main.jpg" alt="" class="profile-photo">
                 </div>
-                <span class="application-title-clickable action-item item">Elijah Ryerson</span>
+                <span class="application-title-clickable action-item item" data-id="system-process-focused">Elijah Ryerson</span>
             </div>
 
             <!-- Application-specific actions, like File, Edit, Selection, etc. -->
@@ -58,33 +58,36 @@
 
     <!-- Context Menu -->
     <template id="contextMenu">
-        <div class="context-menu glass-primary">
-            <div class="context-menu-section">
-                <div class="item context-menu-item">Back</div>
-                <div class="item context-menu-item disabled">Forward</div>
-                <div class="item context-menu-item">Reload</div>
-            </div>
-            <div class="context-menu-break"></div>
-            <div class="context-menu-section">
-                <div class="item context-menu-item">Ask Gemini</div>
-            </div>
-            <div class="context-menu-break"></div>
-            <div class="context-menu-section">
-                <div class="item context-menu-item">Save As...</div>
-                <div class="item context-menu-item">Print...</div>
-                <div class="item context-menu-item">Cast...</div>
-                <div class="item context-menu-item">Search This Tab with Google Lens</div>
-                <div class="item context-menu-item">Open in Reading Mode</div>
-            </div>
-            <div class="context-menu-break"></div>
-            <div class="context-menu-section">
-                <div class="item context-menu-item">Send to Your Device</div>
-                <div class="item context-menu-item">Create QR Code for this Page</div>
-            </div>
-            <div class="context-menu-break"></div>
-            <div class="context-menu-section">
-                <div class="item context-menu-item">View Page Source</div>
-                <div class="item context-menu-item">Inspect</div>
+        <div class="context-container">
+            <div class="context-menu-closing-trigger"></div>
+            <div class="context-menu glass-primary">
+                <div class="context-menu-section">
+                    <div class="item context-menu-item">Back</div>
+                    <div class="item context-menu-item disabled">Forward</div>
+                    <div class="item context-menu-item">Reload</div>
+                </div>
+                <div class="context-menu-break"></div>
+                <div class="context-menu-section">
+                    <div class="item context-menu-item">Ask Gemini</div>
+                </div>
+                <div class="context-menu-break"></div>
+                <div class="context-menu-section">
+                    <div class="item context-menu-item">Save As...</div>
+                    <div class="item context-menu-item">Print...</div>
+                    <div class="item context-menu-item">Cast...</div>
+                    <div class="item context-menu-item">Search This Tab with Google Lens</div>
+                    <div class="item context-menu-item">Open in Reading Mode</div>
+                </div>
+                <div class="context-menu-break"></div>
+                <div class="context-menu-section">
+                    <div class="item context-menu-item">Send to Your Device</div>
+                    <div class="item context-menu-item">Create QR Code for this Page</div>
+                </div>
+                <div class="context-menu-break"></div>
+                <div class="context-menu-section">
+                    <div class="item context-menu-item">View Page Source</div>
+                    <div class="item context-menu-item">Inspect</div>
+                </div>
             </div>
         </div>
     </template>

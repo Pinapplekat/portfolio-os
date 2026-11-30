@@ -7,8 +7,6 @@
 
 .context-menu{
     position: fixed;
-    top: 50%;
-    left: 50%;
 
     padding: 5px;
     display: flex;
@@ -68,4 +66,15 @@
     width: calc(100% - 20px);
     background-color: rgba(121, 121, 121, 0.461);
     height: 1px;
+}
+
+.context-menu-closing-trigger{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
 }

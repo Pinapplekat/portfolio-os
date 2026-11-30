@@ -20,15 +20,15 @@
 }
 
 .action-item{
-    height: 18px;
-    margin: 0px -5px;
-    padding: 0px 14px;
-    border-radius: 10.5px;
+    height: 24px;
+    margin: 0px -2px;
+    padding: 0px 12px;
+    border-radius: 11.2px;
 
     display: inline-block;
 
     text-align: center;
-    line-height: 20px;
+    line-height: 22px;
 }
 
 .left-actions{
@@ -55,6 +55,14 @@
 
 .left-actions .system-actions .item.active{
     background-color: rgba(255, 255, 255, 0.36);
+}
+
+.left-actions .system-actions .profile-action-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 12px;
+    margin-left: 5px;
 }
 
 .left-actions .system-actions .profile-action-button .profile-photo{

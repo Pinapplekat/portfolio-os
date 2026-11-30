@@ -1,3 +1,5 @@
+import { focus } from "./action-bar/system-action-handler.js"
+
 export class ContextMenu{
     constructor(content, location){
         this.content = content
@@ -8,9 +10,12 @@ export class ContextMenu{
 
     beginMenu(position){
         const contextMenuDiv = document.getElementById("contextMenu").content.cloneNode(true).children[0]
-        console.log("Cloning context menu template")
-        contextMenuDiv.style.top = position.y
-        contextMenuDiv.style.left = position.x
+        contextMenuDiv.querySelector('.context-menu').style.top = position.y
+        contextMenuDiv.querySelector('.context-menu').style.left = position.x
+        
+        contextMenuDiv.querySelector('.context-menu-closing-trigger').onclick = () => {
+            focus(null)
+        }
         document.body.appendChild(contextMenuDiv)
     }
 }

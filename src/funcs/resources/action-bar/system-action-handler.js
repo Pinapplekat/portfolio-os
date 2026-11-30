@@ -48,13 +48,21 @@ export const systemActions = [
     }
 ]
 
+export function focus(actionItem){
+    const systemActionButtons = document.querySelector('.system-actions').querySelectorAll('.item')
+    for(let i = 0; i <= systemActionButtons.length-1; i++){
+        systemActionButtons[i].classList.remove('active')
+    }
+    if(actionItem) actionItem.classList.add('active')
+    if(document.querySelector('.context-container')) document.querySelector('.context-container').remove()
+}
+
 export function initSystenActionListeners(){
     const systemActionButtons = document.querySelector('.system-actions').querySelectorAll('.item')
-    console.log(systemActionButtons)
     for(let i = 0; i <= systemActionButtons.length-1; i++){
-        console.log(systemActionButtons[i])
         systemActionButtons[i].onclick = () => {
-            const menu = new ContextMenu(null, {x: systemActionButtons[i].getB, y:0})
+            focus(systemActionButtons[i])
+            const menu = new ContextMenu(systemActionButtons[i], {x: systemActionButtons[i].getBoundingClientRect().left+"px", y: systemActionButtons[i].getBoundingClientRect().top + systemActionButtons[i].getBoundingClientRect().height+8+"px"})
         }
     }
 }
