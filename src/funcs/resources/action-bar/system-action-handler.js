@@ -62,7 +62,7 @@ export function initSystenActionListeners(){
     for(let i = 0; i <= systemActionButtons.length-1; i++){
         systemActionButtons[i].onclick = () => {
             focus(systemActionButtons[i])
-            const menu = new ContextMenu(systemActionButtons[i], {x: systemActionButtons[i].getBoundingClientRect().left+"px", y: systemActionButtons[i].getBoundingClientRect().top + systemActionButtons[i].getBoundingClientRect().height+8+"px"})
+            const menu = new ContextMenu(systemActions.find(action => action.id === systemActionButtons[i].dataset.id), {x: systemActionButtons[i].getBoundingClientRect().left+"px", y: systemActionButtons[i].getBoundingClientRect().top + systemActionButtons[i].getBoundingClientRect().height+8+"px"})
         }
     }
 }
